@@ -1,7 +1,10 @@
 * Next.js is a React framework that provides server-side rendering (SSR), static site generation (SSG), API routes, and full-stack capabilities for building modern web applications. It enhances React's performance, SEO, and scalability.
 
 # 🛠 Why Use Next.js Instead of React?
-While React is a frontend library for building UI components, Next.js extends React by adding key features like:
+* While React is a frontend library for building UI components, Next.js extends React by adding key features like:
+
+![image](https://github.com/user-attachments/assets/1835d06a-0c05-4935-846b-561b8b92a4e6)
+* Next.js is a React framework that adds features like Server-Side Rendering (SSR), Static Site Generation (SSG), API routes, and better SEO.
 
 ##  🚀 Server-Side Rendering (SSR) – Pages load faster by rendering on the server.
 * Server-Side Rendering (SSR) is a rendering technique where a web page is generated on the server and then sent to the browser as a fully rendered HTML document. This improves SEO, performance, and faster initial page load compared to client-side rendering (CSR).
